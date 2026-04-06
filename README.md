@@ -1,0 +1,2 @@
+# automador
+script
